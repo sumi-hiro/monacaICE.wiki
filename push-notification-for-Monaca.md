@@ -1,4 +1,5 @@
 ### プッシュ通知（Monaca用）
+[参考](http://mb.cloud.nifty.com/doc/current/push/basic_usage_monaca.html#/Monaca/)
 * mobile backend 側の設定
   * [プッシュ通知(iOS)](https://github.com/sumi-hiro/monacaICE/wiki/push-notification)の「アプリでの設定」以前までを実施する　←たぶん
 * Monaca 側の設定
