@@ -1,4 +1,4 @@
-### プッシュ通知
+### プッシュ通知（iOS用）
 ニフクラ mobile backendのプッシュ通知機能を利用する
 * APNs（Apple Push Notification Service）の設定と証明書の取得
   * アプリを登録する
