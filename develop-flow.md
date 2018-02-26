@@ -15,3 +15,8 @@
   * iOS, Android用のbuild
   * ビルド済みファイルをDeployGateへ送る
 * DeployGateでアプリ配布
+
+
+#### 代替案
+**Monaca CIを使用しない方法（チケット問題のため）**
+* 上の「werckerがフック」内で、deployブランチにpushするのではなく、monaca-cliからリモートビルドをかける
